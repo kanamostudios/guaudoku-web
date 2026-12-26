@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Crear la clave de firma de Guaudoku</title>
+<style>body{font:18px/1.5 system-ui,sans-serif;max-width:560px;margin:0 auto;padding:20px 20px 80px;color:#2b2436;background:#fffaf3}h1{font-size:26px;line-height:1.2}h2{font-size:20px;margin:0 0 8px}section{background:#fff;border:2px solid #e7dccb;border-radius:16px;padding:18px;margin:18px 0}label{display:block;margin-top:12px;font-weight:600}input{font:inherit;width:100%;box-sizing:border-box;padding:12px;border:2px solid #b9adc9;border-radius:10px;margin-top:4px}button,a.b{display:block;width:100%;box-sizing:border-box;text-align:center;font:inherit;font-weight:700;padding:14px;margin-top:14px;border:0;border-radius:12px;background:#b8402f;color:#fff;text-decoration:none}a.b{background:#3d5f96}button:disabled{background:#8d8697}code{background:#f1edf6;padding:2px 6px;border-radius:6px;user-select:all;overflow-wrap:anywhere}#msg{color:#a02616;font-weight:600;min-height:1.5em}.ok{color:#22703a;font-weight:700;min-height:1.5em}[hidden]{display:none}</style></head><body>
+<h1>Clave de firma de Guaudoku</h1><p>Todo se hace en este móvil. La página no envía nada a internet.</p>
+<section id="s1"><h2>1. Elige una contraseña</h2><p>Mínimo 12 caracteres: letras sin acentos ni ñ, números y signos. <b>Guárdala bien</b>, no se puede recuperar.</p>
+<label>Contraseña<input id="p1" type="password" autocomplete="new-password"></label><label>Repítela<input id="p2" type="password" autocomplete="new-password"></label><label style="font-weight:400"><input id="ver" type="checkbox" style="width:auto"> Ver la contraseña</label><button id="crear">Crear la clave</button><p id="msg" role="alert"></p></section>
+<div id="listo" hidden>
+<section><h2>2. Guarda el archivo</h2><p>Guárdalo también en tu Google Drive. No lo mandes a nadie.</p><a class="b" id="bajar" download="guaudoku-firma.p12">Descargar guaudoku-firma.p12</a></section>
+<section><h2>3. Primer secreto en GitHub</h2><p>En <b>Name</b> pon <code>KEYSTORE_B64</code> y en <b>Secret</b> pega lo que copies aquí.</p><button data-c="k">Copiar la clave</button><p class="ok" role="status"></p><a class="b" target="_blank" rel="noopener" href="https://github.com/kanamostudios/Guaudoku/settings/secrets/actions/new">Abrir GitHub</a></section>
+<section><h2>4. Segundo secreto en GitHub</h2><p>En <b>Name</b> pon <code>KEYSTORE_PASSWORD</code> y en <b>Secret</b> pega la contraseña.</p><button data-c="p">Copiar la contraseña</button><p class="ok" role="status"></p><a class="b" target="_blank" rel="noopener" href="https://github.com/kanamostudios/Guaudoku/settings/secrets/actions/new">Abrir GitHub</a></section>
+<section><h2>5. Al terminar</h2><p>Comprueba que tienes el archivo y la contraseña guardados, y cierra esta página.</p></section></div>
+<script>
+const $=i=>document.getElementById(i),C=crypto.subtle,U=a=>new Uint8Array(a),rnd=n=>crypto.getRandomValues(U(n)),utf=s=>new TextEncoder().encode(s);
+const cat=(...a)=>{const r=U(a.reduce((n,x)=>n+x.length,0));let o=0;for(const x of a){r.set(x,o);o+=x.length}return r};
+// DER
+const tlv=(t,...c)=>{const b=cat(...c),n=b.length,l=n<128?[n]:n<256?[129,n]:n<65536?[130,n>>8,n&255]:[131,n>>16,n>>8&255,n&255];return cat([t],l,b)};
+const seq=(...c)=>tlv(48,...c),set=(...c)=>tlv(49,...c),oct=b=>tlv(4,b),nul=U([5,0]),ctx=(n,...c)=>tlv(160+n,...c);
+const int=v=>{let b;if(typeof v=='number'){b=[];do{b.unshift(v&255);v=Math.floor(v/256)}while(v)}else b=[...v];while(b.length>1&&!b[0]&&b[1]<128)b.shift();if(b[0]>127)b.unshift(0);return tlv(2,U(b))};
+const oid=s=>{const p=s.split('.').map(Number),o=[p[0]*40+p[1]];for(const v of p.slice(2)){const t=[v&127];let x=Math.floor(v/128);while(x){t.unshift(x&127|128);x=Math.floor(x/128)}o.push(...t)}return tlv(6,U(o))};
+const bmp=s=>U([...s].flatMap(c=>[c.charCodeAt(0)>>8,c.charCodeAt(0)&255]));
+const fecha=d=>{const s=d.toISOString().replace(/[-:T]/g,'').slice(0,14)+'Z';return d.getUTCFullYear()<2050?tlv(23,utf(s.slice(2))):tlv(24,utf(s))};
+const sha=async b=>U(await C.digest('SHA-256',b));
+async function certificado(par){const alg=seq(oid('1.2.840.113549.1.1.11'),nul),n=seq(set(seq(oid('2.5.4.3'),tlv(12,utf('Kanamo Studios'))))),a=new Date(Date.now()-864e5),z=new Date(a);z.setUTCFullYear(z.getUTCFullYear()+40);const s=rnd(16);s[0]=s[0]&127|64;
+ const tbs=seq(ctx(0,int(2)),int(s),alg,n,seq(fecha(a),fecha(z)),n,U(await C.exportKey('spki',par.publicKey)));return seq(tbs,alg,tlv(3,U([0]),U(await C.sign('RSASSA-PKCS1-v1_5',par.privateKey,tbs))))}
+// Claves de PKCS#12 (RFC 7292, apéndice B) para el sello que comprueba la contraseña
+async function kdf(pw,salt,it,id){const P=cat(bmp(pw),[0,0]),rep=x=>{const n=64*Math.ceil(x.length/64),r=U(n);for(let i=0;i<n;i++)r[i]=x[i%x.length];return r};let A=cat(U(64).fill(id),rep(salt),rep(P));for(let i=0;i<it;i++)A=await sha(A);return A}
+async function p12(pkcs8,cert,pw,alias){const D='1.2.840.113549.1.7.1',salt=rnd(16),iv=rnd(16),IT=100000;
+ const k=await C.deriveKey({name:'PBKDF2',hash:'SHA-256',salt,iterations:IT},await C.importKey('raw',utf(pw),'PBKDF2',false,['deriveKey']),{name:'AES-CBC',length:256},false,['encrypt']);
+ const enc=U(await C.encrypt({name:'AES-CBC',iv},k,pkcs8)),alg=seq(oid('1.2.840.113549.1.5.13'),seq(seq(oid('1.2.840.113549.1.5.12'),seq(oct(salt),int(IT),int(32),seq(oid('1.2.840.113549.2.9'),nul))),seq(oid('2.16.840.1.101.3.4.1.42'),oct(iv))));
+ const at=set(seq(oid('1.2.840.113549.1.9.20'),set(tlv(30,bmp(alias)))),seq(oid('1.2.840.113549.1.9.21'),set(oct(await sha(cert)))));
+ const key=seq(seq(oid('1.2.840.113549.1.12.10.1.2'),ctx(0,seq(alg,oct(enc))),at)),crt=seq(seq(oid('1.2.840.113549.1.12.10.1.3'),ctx(0,seq(oid('1.2.840.113549.1.9.22.1'),ctx(0,oct(cert)))),at));
+ const data=b=>seq(oid(D),ctx(0,oct(b))),safe=seq(data(key),data(crt)),ms=rnd(16),MI=10000,mk=await C.importKey('raw',await kdf(pw,ms,MI,3),{name:'HMAC',hash:'SHA-256'},false,['sign']),mac=U(await C.sign('HMAC',mk,safe));
+ return seq(int(3),data(safe),seq(seq(seq(oid('2.16.840.1.101.3.4.2.1'),nul),oct(mac)),oct(ms),int(MI)))}
+const copia={};
+$('ver').onchange=e=>$('p1').type=$('p2').type=e.target.checked?'text':'password';
+$('crear').onclick=async()=>{const a=$('p1').value,m=t=>$('msg').textContent=t;if(a.length<12)return m('Tiene que tener 12 caracteres o más.');if(!/^[\x21-\x7e]+$/.test(a))return m('Quita espacios, acentos y ñ.');if(a!=$('p2').value)return m('Las dos contraseñas no son iguales.');
+ $('crear').disabled=true;m('Creando… puede tardar unos segundos.');
+ try{const par=await C.generateKey({name:'RSASSA-PKCS1-v1_5',modulusLength:4096,publicExponent:U([1,0,1]),hash:'SHA-256'},true,['sign','verify']),f=await p12(U(await C.exportKey('pkcs8',par.privateKey)),await certificado(par),a,'guaudoku');
+ copia.p=a;copia.k=btoa([...f].map(x=>String.fromCharCode(x)).join(''));$('bajar').href=URL.createObjectURL(new Blob([f],{type:'application/x-pkcs12'}));m('');$('s1').hidden=true;$('listo').hidden=false;scrollTo(0,0)}catch(e){m('No se ha podido crear: '+e.message);$('crear').disabled=false}};
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=async()=>{const o=b.nextElementSibling;try{await navigator.clipboard.writeText(copia[b.dataset.c]);o.textContent='Copiado ✓'}catch{o.textContent='No se ha podido copiar. Avísame.'}});
+addEventListener('beforeunload',e=>{if(copia.k)e.preventDefault()});
+</script></body></html>
