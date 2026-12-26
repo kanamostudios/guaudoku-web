@@ -1,0 +1,121 @@
+{
+ "v": 1,
+ "m": [
+  {
+   "id": "2026-12-26-hola",
+   "d": "2026-12-26",
+   "para": "todos",
+   "siempre": true,
+   "g": {
+    "bones": 100,
+    "hints": 2
+   },
+   "t": {
+    "es": [
+     "¡Bienvenido a Guaudoku!",
+     "Este es tu buzón. Aquí llegarán las novedades del juego y algún regalo de vez en cuando.\nEste es el primero. ¡Gracias por jugar!"
+    ],
+    "en": [
+     "Welcome to Guaudoku!",
+     "This is your mailbox. Game news and a gift now and then will arrive here.\nHere’s the first one. Thanks for playing!"
+    ],
+    "pt": [
+     "Boas-vindas ao Guaudoku!",
+     "Esta é a sua caixa de correio. Aqui chegam as novidades do jogo e, de vez em quando, um presente.\nEste é o primeiro. Obrigado por jogar!"
+    ],
+    "fr": [
+     "Bienvenue dans Guaudoku !",
+     "Voici ta boîte aux lettres. Tu y recevras les nouveautés du jeu et un cadeau de temps en temps.\nVoici le premier. Merci de jouer !"
+    ],
+    "de": [
+     "Willkommen bei Guaudoku!",
+     "Das ist dein Briefkasten. Hier kommen Neuigkeiten und ab und zu ein Geschenk an.\nHier ist das erste. Danke fürs Spielen!"
+    ],
+    "it": [
+     "Benvenuto in Guaudoku!",
+     "Questa è la tua posta. Qui arriveranno le novità del gioco e ogni tanto un regalo.\nEcco il primo. Grazie per giocare!"
+    ],
+    "ru": [
+     "Добро пожаловать в Guaudoku!",
+     "Это твоя почта. Сюда будут приходить новости игры и иногда подарки.\nВот первый. Спасибо за игру!"
+    ],
+    "tr": [
+     "Guaudoku’ya hoş geldin!",
+     "Burası senin posta kutun. Oyun haberleri ve ara sıra hediyeler buraya gelecek.\nİşte ilki. Oynadığın için teşekkürler!"
+    ],
+    "id": [
+     "Selamat datang di Guaudoku!",
+     "Ini kotak suratmu. Kabar terbaru dan sesekali hadiah akan masuk ke sini.\nIni yang pertama. Terima kasih sudah bermain!"
+    ],
+    "ja": [
+     "Guaudokuへようこそ！",
+     "ここはあなたのメールボックスです。ゲームのお知らせや、ときどきプレゼントが届きます。\nこれが最初のプレゼントです。遊んでくれてありがとう！"
+    ],
+    "ko": [
+     "Guaudoku에 오신 것을 환영해요!",
+     "여기는 우편함이에요. 게임 소식과 가끔 선물이 도착해요.\n첫 선물이에요. 플레이해 주셔서 고마워요!"
+    ],
+    "zh": [
+     "欢迎来到Guaudoku！",
+     "这里是你的信箱，会收到游戏新消息，偶尔还有礼物。\n这是第一份礼物。感谢你的游玩！"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-26-novedades",
+   "d": "2026-12-26",
+   "h": "2027-02-28",
+   "para": "prueba",
+   "t": {
+    "es": [
+     "Novedades",
+     "• Tu objetivo: elige lo que quieres comprar y mira cuánto te falta\n• Más huesos en los tableros grandes y por no fallar\n• Sonidos nuevos al ganar y al fallar\n• Modo noche y modo daltónico\n• Este buzón"
+    ],
+    "en": [
+     "What’s new",
+     "• Your goal: pick what you want to buy and see how far you are\n• More bones on big boards and for playing without mistakes\n• New win and mistake sounds\n• Night mode and colorblind mode\n• This mailbox"
+    ],
+    "pt": [
+     "Novidades",
+     "• Seu objetivo: escolha o que quer comprar e veja quanto falta\n• Mais ossos nos tabuleiros grandes e por não errar\n• Sons novos ao vencer e ao errar\n• Modo noturno e modo daltônico\n• Esta caixa de correio"
+    ],
+    "fr": [
+     "Nouveautés",
+     "• Ton objectif : choisis ce que tu veux acheter et vois ce qu’il te manque\n• Plus d’os sur les grands plateaux et sans erreur\n• Nouveaux sons de victoire et d’erreur\n• Mode nuit et mode daltonien\n• Cette boîte aux lettres"
+    ],
+    "de": [
+     "Neuigkeiten",
+     "• Dein Ziel: Wähle, was du kaufen willst, und sieh, wie viel fehlt\n• Mehr Knochen auf großen Brettern und ohne Fehler\n• Neue Töne beim Gewinnen und bei Fehlern\n• Nachtmodus und Farbenblind-Modus\n• Dieser Briefkasten"
+    ],
+    "it": [
+     "Novità",
+     "• Il tuo obiettivo: scegli cosa vuoi comprare e guarda quanto manca\n• Più ossa nelle griglie grandi e senza errori\n• Nuovi suoni quando vinci e quando sbagli\n• Modalità notte e modalità daltonici\n• Questa posta"
+    ],
+    "ru": [
+     "Что нового",
+     "• Твоя цель: выбери, что хочешь купить, и смотри, сколько осталось\n• Больше косточек на больших полях и за игру без ошибок\n• Новые звуки победы и ошибки\n• Ночной режим и режим для дальтоников\n• Эта почта"
+    ],
+    "tr": [
+     "Yenilikler",
+     "• Hedefin: almak istediğini seç, ne kadar kaldığını gör\n• Büyük tahtalarda ve hatasız oyunda daha çok kemik\n• Yeni kazanma ve hata sesleri\n• Gece modu ve renk körü modu\n• Bu posta kutusu"
+    ],
+    "id": [
+     "Yang baru",
+     "• Targetmu: pilih yang ingin dibeli dan lihat sisanya\n• Lebih banyak tulang di papan besar dan tanpa salah\n• Suara baru saat menang dan salah\n• Mode malam dan mode buta warna\n• Kotak surat ini"
+    ],
+    "ja": [
+     "新しいこと",
+     "・目標：ほしい物を選ぶと、あと何本かわかります\n・大きな盤面とノーミスで骨がもっともらえます\n・勝ったときとミスのときの新しい音\n・ナイトモードと色覚サポート\n・このメールボックス"
+    ],
+    "ko": [
+     "새로운 소식",
+     "• 나의 목표: 사고 싶은 것을 고르고 얼마나 남았는지 확인하세요\n• 큰 보드와 실수 없는 플레이에 뼈다귀를 더 드려요\n• 승리와 실수 효과음 추가\n• 야간 모드와 색약 모드\n• 이 우편함"
+    ],
+    "zh": [
+     "新内容",
+     "• 你的目标：选好想买的东西，看看还差多少\n• 大棋盘和零失误可得更多骨头\n• 新的胜利和失误音效\n• 夜间模式和色盲模式\n• 这个信箱"
+    ]
+   }
+  }
+ ]
+}
