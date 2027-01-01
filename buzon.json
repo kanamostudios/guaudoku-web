@@ -284,6 +284,61 @@
      "• 小分队：游戏里的十只狗在联赛中陪你，每天有一只在邮箱里向你挑战\n• 有一天没玩，连续记录会暂停。连续3天不玩就会消失；如果开启了通知，我们会提前提醒你\n• 关卡之间的广告更少，前25关没有广告\n• 过了第25关后，我们会问你觉得怎么样。你的意见很有帮助！"
     ]
    }
+  },
+  {
+   "id": "2027-01-02-dificultad",
+   "d": "2027-01-02",
+   "para": "prueba",
+   "t": {
+    "es": [
+     "Novedades de Año Nuevo",
+     "• Los niveles suben poco a poco: ya no hay uno facilísimo y el siguiente imposible.\n• Cada día, una misión difícil con 150 huesos, y un botón para recoger todo.\n• Algo gratis en la tienda cada día.\n• La racha da 100 huesos más cada semana.\n• En la Liga sube el 25 % de arriba y baja el 25 % de abajo.\n• Al retar a un amigo se manda un enlace que abre el juego."
+    ],
+    "en": [
+     "New Year news",
+     "• Levels now get harder little by little: no more easy one followed by an impossible one.\n• A hard mission every day for 150 bones, and a button to claim everything.\n• Something free in the shop every day.\n• Your streak pays 100 more bones each week.\n• In the League the top 25% move up and the bottom 25% move down.\n• Challenging a friend now sends a link that opens the game."
+    ],
+    "pt": [
+     "Novidades de Ano Novo",
+     "• Os níveis ficam mais difíceis aos poucos.\n• Uma missão difícil por dia com 150 ossos e um botão para pegar tudo.\n• Algo grátis na loja todos os dias.\n• A sequência dá 100 ossos a mais por semana.\n• Na Liga, os 25% do topo sobem e os 25% do fim descem.\n• Desafiar um amigo agora envia um link que abre o jogo."
+    ],
+    "fr": [
+     "Nouveautés du Nouvel An",
+     "• Les niveaux deviennent difficiles petit à petit.\n• Une mission difficile par jour pour 150 os, et un bouton pour tout prendre.\n• Quelque chose de gratuit chaque jour dans la boutique.\n• La série rapporte 100 os de plus chaque semaine.\n• Dans la Ligue, les 25 % du haut montent et les 25 % du bas descendent.\n• Défier un ami envoie un lien qui ouvre le jeu."
+    ],
+    "de": [
+     "Neues zum neuen Jahr",
+     "• Die Level werden jetzt nach und nach schwerer.\n• Jeden Tag eine schwere Mission für 150 Knochen und ein Knopf, um alles abzuholen.\n• Jeden Tag etwas gratis im Shop.\n• Deine Serie bringt jede Woche 100 Knochen mehr.\n• In der Liga steigen die oberen 25 % auf und die unteren 25 % ab.\n• Wer einen Freund herausfordert, schickt jetzt einen Link, der das Spiel öffnet."
+    ],
+    "it": [
+     "Novità di Capodanno",
+     "• I livelli diventano difficili poco a poco.\n• Ogni giorno una missione difficile da 150 ossi e un pulsante per ritirare tutto.\n• Ogni giorno qualcosa di gratis nel negozio.\n• La serie dà 100 ossi in più ogni settimana.\n• In Lega il 25% in alto sale e il 25% in basso scende.\n• Sfidare un amico ora invia un link che apre il gioco."
+    ],
+    "ru": [
+     "Новогодние новости",
+     "• Уровни теперь усложняются постепенно.\n• Каждый день сложное задание на 150 костей и кнопка «Забрать всё».\n• Каждый день что-то бесплатное в магазине.\n• Серия приносит на 100 костей больше каждую неделю.\n• В лиге верхние 25% поднимаются, нижние 25% опускаются.\n• Вызов другу теперь отправляет ссылку, которая открывает игру."
+    ],
+    "tr": [
+     "Yeni yıl yenilikleri",
+     "• Seviyeler artık yavaş yavaş zorlaşıyor.\n• Her gün 150 kemiklik zor bir görev ve hepsini al düğmesi.\n• Mağazada her gün ücretsiz bir şey.\n• Seri her hafta 100 kemik daha fazla verir.\n• Ligde üstteki %25 yükselir, alttaki %25 düşer.\n• Arkadaşına meydan okuyunca oyunu açan bir bağlantı gider."
+    ],
+    "id": [
+     "Kabar Tahun Baru",
+     "• Level kini makin sulit sedikit demi sedikit.\n• Misi sulit setiap hari berhadiah 150 tulang dan tombol ambil semua.\n• Ada yang gratis di toko setiap hari.\n• Rentetan memberi 100 tulang lebih banyak tiap minggu.\n• Di Liga, 25% teratas naik dan 25% terbawah turun.\n• Menantang teman kini mengirim tautan yang membuka game."
+    ],
+    "ja": [
+     "新年のお知らせ",
+     "• レベルが少しずつ難しくなるようになりました。\n• 毎日、骨150本の難しいミッションと「すべて受け取る」ボタン。\n• ショップで毎日ひとつ無料。\n• 連続記録のごほうびが毎週100本ずつ増えます。\n• リーグは上位25%が昇格、下位25%が降格します。\n• 友だちへの挑戦は、ゲームが開くリンクで送られます。"
+    ],
+    "ko": [
+     "새해 소식",
+     "• 레벨이 이제 조금씩 어려워져요.\n• 매일 뼈다귀 150개짜리 어려운 미션과 모두 받기 버튼이 있어요.\n• 상점에서 매일 하나가 무료예요.\n• 연속 기록 보상이 매주 100개씩 늘어나요.\n• 리그는 상위 25%가 승급하고 하위 25%가 강등돼요.\n• 친구에게 도전하면 게임을 여는 링크가 전송돼요."
+    ],
+    "zh": [
+     "新年新内容",
+     "• 关卡现在会循序渐进地变难。\n• 每天一个困难任务，奖励150根骨头，还有全部领取按钮。\n• 商店每天有一件免费。\n• 连续记录每周多给100根骨头。\n• 联赛中前25%晋级，后25%降级。\n• 挑战好友时会发送可直接打开游戏的链接。"
+    ]
+   }
   }
  ]
 }
