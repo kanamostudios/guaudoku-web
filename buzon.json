@@ -12,51 +12,51 @@
    },
    "t": {
     "es": [
-     "¡Bienvenido a Guaudoku!",
+     "¡Bienvenido a Canidoku!",
      "Este es tu buzón. Aquí llegarán las novedades del juego y algún regalo de vez en cuando.\nEste es el primero. ¡Gracias por jugar!"
     ],
     "en": [
-     "Welcome to Guaudoku!",
+     "Welcome to Canidoku!",
      "This is your mailbox. Game news and a gift now and then will arrive here.\nHere’s the first one. Thanks for playing!"
     ],
     "pt": [
-     "Boas-vindas ao Guaudoku!",
+     "Boas-vindas ao Canidoku!",
      "Esta é a sua caixa de correio. Aqui chegam as novidades do jogo e, de vez em quando, um presente.\nEste é o primeiro. Obrigado por jogar!"
     ],
     "fr": [
-     "Bienvenue dans Guaudoku !",
+     "Bienvenue dans Canidoku !",
      "Voici ta boîte aux lettres. Tu y recevras les nouveautés du jeu et un cadeau de temps en temps.\nVoici le premier. Merci de jouer !"
     ],
     "de": [
-     "Willkommen bei Guaudoku!",
+     "Willkommen bei Canidoku!",
      "Das ist dein Briefkasten. Hier kommen Neuigkeiten und ab und zu ein Geschenk an.\nHier ist das erste. Danke fürs Spielen!"
     ],
     "it": [
-     "Benvenuto in Guaudoku!",
+     "Benvenuto in Canidoku!",
      "Questa è la tua posta. Qui arriveranno le novità del gioco e ogni tanto un regalo.\nEcco il primo. Grazie per giocare!"
     ],
     "ru": [
-     "Добро пожаловать в Guaudoku!",
+     "Добро пожаловать в Canidoku!",
      "Это твоя почта. Сюда будут приходить новости игры и иногда подарки.\nВот первый. Спасибо за игру!"
     ],
     "tr": [
-     "Guaudoku’ya hoş geldin!",
+     "Canidoku’ya hoş geldin!",
      "Burası senin posta kutun. Oyun haberleri ve ara sıra hediyeler buraya gelecek.\nİşte ilki. Oynadığın için teşekkürler!"
     ],
     "id": [
-     "Selamat datang di Guaudoku!",
+     "Selamat datang di Canidoku!",
      "Ini kotak suratmu. Kabar terbaru dan sesekali hadiah akan masuk ke sini.\nIni yang pertama. Terima kasih sudah bermain!"
     ],
     "ja": [
-     "Guaudokuへようこそ！",
+     "Canidokuへようこそ！",
      "ここはあなたのメールボックスです。ゲームのお知らせや、ときどきプレゼントが届きます。\nこれが最初のプレゼントです。遊んでくれてありがとう！"
     ],
     "ko": [
-     "Guaudoku에 오신 것을 환영해요!",
+     "Canidoku에 오신 것을 환영해요!",
      "여기는 우편함이에요. 게임 소식과 가끔 선물이 도착해요.\n첫 선물이에요. 플레이해 주셔서 고마워요!"
     ],
     "zh": [
-     "欢迎来到Guaudoku！",
+     "欢迎来到Canidoku！",
      "这里是你的信箱，会收到游戏新消息，偶尔还有礼物。\n这是第一份礼物。感谢你的游玩！"
     ]
    }
@@ -337,6 +337,62 @@
     "zh": [
      "新年新内容",
      "• 关卡现在会循序渐进地变难。\n• 每天一个困难任务，奖励150根骨头，还有全部领取按钮。\n• 你的狗狗会穿着服装出现在所有棋盘上。\n• 连续记录每周多给100根骨头。\n• 联赛中前25%晋级，后25%降级。\n• 挑战好友时会发送可直接打开游戏的链接。"
+    ]
+   }
+  },
+  {
+   "id": "2027-01-02-nombre",
+   "d": "2027-01-02",
+   "h": "2027-03-31",
+   "para": "todos",
+   "t": {
+    "es": [
+     "¡Nuevo nombre!",
+     "El juego ahora se llama Canidoku, con logotipo nuevo. Lo verás al actualizar.\nTus perros, trajes, huesos y niveles siguen igual: no pierdes nada."
+    ],
+    "en": [
+     "New name!",
+     "The game is now called Canidoku, with a new logo. You’ll see it when you update.\nYour dogs, costumes, bones and levels stay the same: nothing is lost."
+    ],
+    "pt": [
+     "Nome novo!",
+     "O jogo agora se chama Canidoku, com um logotipo novo. Você vai ver ao atualizar.\nSeus cães, trajes, ossos e níveis continuam iguais: nada se perde."
+    ],
+    "fr": [
+     "Nouveau nom !",
+     "Le jeu s’appelle maintenant Canidoku, avec un nouveau logo. Tu le verras après la mise à jour.\nTes chiens, costumes, os et niveaux ne changent pas : rien n’est perdu."
+    ],
+    "de": [
+     "Neuer Name!",
+     "Das Spiel heißt jetzt Canidoku und hat ein neues Logo. Du siehst es nach dem Update.\nDeine Hunde, Kostüme, Knochen und Level bleiben gleich: Nichts geht verloren."
+    ],
+    "it": [
+     "Nuovo nome!",
+     "Il gioco ora si chiama Canidoku, con un nuovo logo. Lo vedrai dopo l’aggiornamento.\nI tuoi cani, costumi, ossi e livelli restano uguali: non perdi nulla."
+    ],
+    "ru": [
+     "Новое имя!",
+     "Теперь игра называется Canidoku, и у неё новый логотип. Ты увидишь его после обновления.\nСобаки, костюмы, кости и уровни остаются на месте: ничего не пропадёт."
+    ],
+    "tr": [
+     "Yeni isim!",
+     "Oyunun adı artık Canidoku ve yeni bir logosu var. Güncelleyince göreceksin.\nKöpeklerin, kostümlerin, kemiklerin ve seviyelerin aynı kalıyor: hiçbir şey kaybolmaz."
+    ],
+    "id": [
+     "Nama baru!",
+     "Gim ini sekarang bernama Canidoku, dengan logo baru. Kamu akan melihatnya setelah memperbarui.\nAnjing, kostum, tulang, dan levelmu tetap sama: tidak ada yang hilang."
+    ],
+    "ja": [
+     "新しい名前！",
+     "ゲームの名前が「Canidoku」になり、ロゴも新しくなりました。アップデートすると表示されます。\n犬、衣装、骨、レベルはそのまま。何も消えません。"
+    ],
+    "ko": [
+     "새 이름!",
+     "게임 이름이 Canidoku로 바뀌고 로고도 새로워졌어요. 업데이트하면 볼 수 있어요.\n강아지, 의상, 뼈다귀, 레벨은 그대로예요. 아무것도 사라지지 않아요."
+    ],
+    "zh": [
+     "新名字！",
+     "游戏现在改名为 Canidoku，还有全新的标志。更新后就能看到。\n你的狗狗、服装、骨头和关卡都不变，不会丢失任何内容。"
     ]
    }
   }
